@@ -1,3 +1,6 @@
+---
+description: Read this before creating or modifying UI components in this project.
+---
 # UI Components
 
 This project relies entirely on the [shadcn/ui](https://ui.shadcn.com/) component library for all user interface elements.

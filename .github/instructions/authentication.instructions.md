@@ -1,3 +1,6 @@
+---
+description : Read this before implementing or modifying authentication in the project.
+---
 # Authentication
 
 This document covers all authentication-related conventions for the Link Shortener project.

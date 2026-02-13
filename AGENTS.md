@@ -1,6 +1,6 @@
 # Agent Instructions
 
-This document serves as the central reference for LLM agents working on the Link Shortener project. For detailed information, refer to the specific instruction files in the `/docs` directory.
+This document serves as the central reference for LLM agents working on the Link Shortener project. For detailed information.
 
 ## Quick Reference
 
@@ -13,9 +13,6 @@ This document serves as the central reference for LLM agents working on the Link
 
 ## Documentation Structure
 
-**CRITICAL**: All agent instructions are organized in the `/docs` directory. It is **incredibly important to ALWAYS read the relevant individual instruction files within `/docs` BEFORE generating any code**. This ensures consistency with project standards and prevents rework.
-
-Refer to the appropriate `.md` file for your task:
 
 ## Essential Commands
 
@@ -44,13 +41,6 @@ npx drizzle-kit migrate   # Run migrations
 - **Tailwind CSS**: Utility-first CSS with PostCSS v4
 - **shadcn/ui**: Accessible React components
 
-## Before Starting
-
-1. Review [PROJECT_OVERVIEW.md](/docs/PROJECT_OVERVIEW.md) to understand the project goals
-2. Check [CODING_STANDARDS.md](/docs/CODING_STANDARDS.md) for code style expectations
-3. Consult [ARCHITECTURE.md](/docs/ARCHITECTURE.md) to understand how components fit together
-4. Reference specific guides based on your task (API, UI, Database, etc.)
-
 ## Important Notes
 
 - All TypeScript files must maintain strict type safety (`strict: true` in tsconfig.json)
@@ -70,10 +60,6 @@ Required environment variables (should be configured in `.env.local`):
 
 ## Getting Help
 
-When working on specific features:
-
-- **User features**: See [AUTHENTICATION.md](/docs/AUTHENTICATION.md)
-- **UI development**: See [UI_COMPONENTS.md](/docs/UI_COMPONENTS.md)
 
 
 ---
