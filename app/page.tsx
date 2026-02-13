@@ -72,9 +72,6 @@ export default async function Home() {
 
           <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
             <GetStartedButton />
-            <button className="rounded-lg border border-zinc-700 px-8 py-3 font-semibold text-zinc-200 transition-all hover:border-zinc-500 hover:bg-zinc-800/50">
-              Learn More
-            </button>
           </div>
         </div>
       </section>
