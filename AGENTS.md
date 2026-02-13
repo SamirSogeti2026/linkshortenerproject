@@ -59,6 +59,7 @@ npx drizzle-kit migrate   # Run migrations
 - All async operations should use proper error handling
 - Protected routes require Clerk authentication
 - Database changes must include migrations
+- **CRITICAL**: `middleware.ts` is **DEPRECATED** in this project's Next.js version. Use `proxy.js` instead for request routing and middleware logic
 
 ## Environment Setup
 
